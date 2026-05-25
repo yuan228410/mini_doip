@@ -1,0 +1,6 @@
+function(diag_apply_sanitizers target)
+    if(DIAG_ENABLE_ASAN AND NOT MSVC)
+        target_compile_options(${target} PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer)
+        target_link_options(${target} PRIVATE -fsanitize=address,undefined)
+    endif()
+endfunction()

@@ -1,0 +1,7 @@
+add_executable(tester_read_vin tester_read_vin.cpp)
+target_link_libraries(tester_read_vin PRIVATE diag_uds)
+diag_apply_warnings(tester_read_vin)
+
+add_executable(ecu_minimal ecu_minimal.cpp)
+target_link_libraries(ecu_minimal PRIVATE diag_uds)
+diag_apply_warnings(ecu_minimal)

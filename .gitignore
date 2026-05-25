@@ -1,0 +1,40 @@
+# Build
+build/
+build-*/
+out/
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cache/
+.comate/
+
+# Compiled
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.so
+*.dylib
+*.dll
+
+# CMake
+compile_commands.json
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.user
